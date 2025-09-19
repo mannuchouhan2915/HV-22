@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="row">
+  <div class="col-md-8 offset-md-2">
+    <div class="card">
+      <div class="card-header">
+        <h5 class="mb-0">Account Verification</h5>
+      </div>
+      <div class="card-body">
+        {% if success %}
+          <div class="alert alert-success">{{ message }}</div>
+          <a class="btn btn-primary" href="{% url 'login' %}">Go to Login</a>
+        {% else %}
+          <div class="alert alert-danger">{{ message }}</div>
+          <a class="btn btn-secondary" href="/">Back to Home</a>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
